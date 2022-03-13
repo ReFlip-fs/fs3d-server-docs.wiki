@@ -37,4 +37,5 @@ ob_end_flush();
 If you did everything correctly and Flipnote Studio 3D isn't rebel with you, you should be able to connect to the custom server using this button (change between versions):
 - Ugomemo Gallery World/インターネットコミュニティ button
 - Nintendo DSi Gallery button
+
 And boom! There it is, your Flipnote Studio 3D patch works as expected.
