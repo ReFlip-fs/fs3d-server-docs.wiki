@@ -12,7 +12,7 @@ Flipnote Studio 3D's SSL implementation (https:// implementation) only works wit
 Or, nowadays it's extremly rare to find one that is < 900 bytes unless you create a self-signed certificate/use the expired DST Root CA X3 certificate from Let's Encrypt.
 ### Or, just use HTTP and not HTTPS
 Surprisingly, Flipnote Studio 3D accept **both** http:// and https:// URLs. 
-This is not common for 3DS application, even more for applications created by Nintendo.
+This is not common for 3DS applications, even more for applications created by Nintendo.
 
 There is disadvantages from using this, as:
 - No Ugm-SessionID support (can be fixed by using a session id in the GET parameters of the URL)
