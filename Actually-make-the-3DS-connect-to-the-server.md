@@ -25,7 +25,7 @@ Because it needs a accurate Content-Length header for it to connect. If it doesn
 So, to make it simple, if your server doesn't send a accurate Content-Length header (like nginx, for example), you need to make one manually.
 
 An easy workaround for this in PHP can be like this:
-```
+```php
 // start recording the length of the page
 ob_start();
 // at the end of the PHP script
